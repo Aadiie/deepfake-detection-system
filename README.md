@@ -259,13 +259,12 @@ The architecture improved:
 
 # Screenshots
 
-## Web Interface
 
-![Web Interface](results/interface.png)
 
 ## Prediction Result
 
-![Prediction Result](results/result.png)
+<img width="955" height="384" alt="image" src="https://github.com/user-attachments/assets/d4c1365d-d308-4203-9660-ba56b1c4f33c" />
+
 
 ## Confusion Matrix
 
