@@ -1,0 +1,274 @@
+1.26.4)
+Requirement already satisfied: filelock in /opt/anaconda3/envs/deepguard/lib/python3.10/site-packages (from torch) (3.20.3)
+Requirement already satisfied: typing-extensions>=4.8.0 in /opt/anaconda3/envs/deepguard/lib/python3.10/site-packages (from torch) (4.15.0)
+Requirement already satisfied: sympy in /opt/anaconda3/envs/deepguard/lib/python3.10/site-packages (from torch) (1.14.0)
+Requirement already satisfied: networkx in /opt/anaconda3/envs/deepguard/lib/python3.10/site-packages (from torch) (3.4.2)
+Requirement already satisfied: jinja2 in /opt/anaconda3/envs/deepguard/lib/python3.10/site-packages (from torch) (3.1.6)
+Requirement already satisfied: fsspec in /opt/anaconda3/envs/deepguard/lib/python3.10/site-packages (from torch) (2025.10.0)
+Requirement already satisfied: pillow!=8.3.*,>=5.3.0 in /opt/anaconda3/envs/deepguard/lib/python3.10/site-packages (from torchvision) (10.2.0)
+INFO: pip is looking at multiple versions of torchaudio to determine which version is compatible with other requirements. This could take a while.
+Collecting torchaudio
+  Downloading torchaudio-2.11.0-cp310-cp310-macosx_11_0_arm64.whl.metadata (6.9 kB)
+Requirement already satisfied: requests<3.0.0,>=2.0.0 in /opt/anaconda3/envs/deepguard/lib/python3.10/site-packages (from facenet-pytorch) (2.32.5)
+Requirement already satisfied: charset_normalizer<4,>=2 in /opt/anaconda3/envs/deepguard/lib/python3.10/site-packages (from requests<3.0.0,>=2.0.0->facenet-pytorch) (3.4.4)
+Requirement already satisfied: idna<4,>=2.5 in /opt/anaconda3/envs/deepguard/lib/python3.10/site-packages (from requests<3.0.0,>=2.0.0->facenet-pytorch) (3.11)
+Requirement already satisfied: urllib3<3,>=1.21.1 in /opt/anaconda3/envs/deepguard/lib/python3.10/site-packages (from requests<3.0.0,>=2.0.0->facenet-pytorch) (2.6.3)
+Requirement already satisfied: certifi>=2017.4.17 in /opt/anaconda3/envs/deepguard/lib/python3.10/site-packages (from requests<3.0.0,>=2.0.0->facenet-pytorch) (2026.1.4)
+Requirement already satisfied: MarkupSafe>=2.0 in /opt/anaconda3/envs/deepguard/lib/python3.10/site-packages (from jinja2->torch) (3.0.3)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in /opt/anaconda3/envs/deepguard/lib/python3.10/site-packages (from sympy->torch) (1.3.0)
+Using cached opencv_python-4.9.0.80-cp37-abi3-macosx_11_0_arm64.whl (35.4 MB)
+Downloading torchaudio-2.11.0-cp310-cp310-macosx_11_0_arm64.whl (684 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 684.1/684.1 kB 1.5 MB/s  0:00:00
+Installing collected packages: torchaudio, opencv-python
+  Attempting uninstall: torchaudio
+    Found existing installation: torchaudio 2.10.0
+    Uninstalling torchaudio-2.10.0:
+      Successfully uninstalled torchaudio-2.10.0
+Successfully installed opencv-python-4.9.0.80 torchaudio-2.11.0
+(deepguard) aditya@adityas-MacBook-Pro Deep_Guard % /opt/anaconda3/envs/deepguard/bin/python /Users/aditya/Documents/VIT/8
+thSem/Capstone/Deep_Guard/src/preprocess.py
+^C/opt/anaconda3/envs/deepguard/bin/python /Users/aditya/Documents/VIT/8thSem/Capstone/Deep_Guard/src/preprocess.py
+Traceback (most recent call last):
+  File "/Users/aditya/Documents/VIT/8thSem/Capstone/Deep_Guard/src/preprocess.py", line 3, in <module>
+    import cv2
+  File "/opt/anaconda3/envs/deepguard/lib/python3.10/site-packages/cv2/__init__.py", line 181, in <module>
+    bootstrap()
+  File "/opt/anaconda3/envs/deepguard/lib/python3.10/site-packages/cv2/__init__.py", line 153, in bootstrap
+    native_module = importlib.import_module("cv2")
+  File "/opt/anaconda3/envs/deepguard/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+KeyboardInterrupt
+
+(deepguard) aditya@adityas-MacBook-Pro Deep_Guard % /opt/anaconda3/envs/deepguard/bin/python /Users/aditya/Documents/VIT/8
+thSem/Capstone/Deep_Guard/src/preprocess.py
+Torch: 2.2.2
+Numpy: 1.26.4
+OpenCV: 4.9.0
+(deepguard) aditya@adityas-MacBook-Pro Deep_Guard % python preprocess.py
+python: can't open file '/Users/aditya/Documents/VIT/8thSem/Capstone/Deep_Guard/preprocess.py': [Errno 2] No such file or directory
+(deepguard) aditya@adityas-MacBook-Pro Deep_Guard % cd src
+(deepguard) aditya@adityas-MacBook-Pro src % python preprocess.py
+🚀 Apple Silicon (MPS) detected! Hardware acceleration enabled.
+
+Processing 1000 videos in 'original'...
+Extracting original: 100%|████████████████████████████████████████████████████████████| 1000/1000 [33:07<00:00,  1.99s/it]
+
+Processing 1000 videos in 'Deepfakes'...
+Extracting Deepfakes: 100%|███████████████████████████████████████████████████████████| 1000/1000 [32:50<00:00,  1.97s/it]
+
+Processing 1000 videos in 'Face2Face'...
+Extracting Face2Face: 100%|███████████████████████████████████████████████████████████| 1000/1000 [32:29<00:00,  1.95s/it]
+
+Processing 1000 videos in 'FaceSwap'...
+Extracting FaceSwap: 100%|████████████████████████████████████████████████████████████| 1000/1000 [27:02<00:00,  1.62s/it]
+
+Processing 1000 videos in 'NeuralTextures'...
+Extracting NeuralTextures: 100%|██████████████████████████████████████████████████████| 1000/1000 [26:50<00:00,  1.61s/it]
+
+ Preprocessing Complete! the training images are ready in data/processed/train_ff++/
+(deepguard) aditya@adityas-MacBook-Pro src % python preprocess.py
+🖥️ Using CPU for MTCNN to ensure stable face extraction.
+
+Processing 1000 videos in 'original'...
+Extracting original: 100%|██████████████████████████████████████████████████████████| 1000/1000 [1:20:56<00:00,  4.86s/it]
+✅ Successfully saved 17459 face images for original!
+
+Processing 1000 videos in 'Deepfakes'...
+Extracting Deepfakes: 100%|█████████████████████████████████████████████████████████| 1000/1000 [1:20:43<00:00,  4.84s/it]
+✅ Successfully saved 17445 face images for Deepfakes!
+
+Processing 1000 videos in 'Face2Face'...
+Extracting Face2Face:  10%|█████▊                                                     | 99/1000 [08:07<1:53:Extracting Face2Face:  10%|█████▊                                                    | 100/1000 [08:10<1:31:Extracting Face2Face:  10%|█████▊                                                    | 101/1000 [08:13<1:18:Extracting Face2Face:  10%|█████▉                                                    | 102/1000 [08:22<1:34:Extracting Face2Face:  10%|█████▉                                                    | 103/1000 [08:28<1:34:Extracting Face2Face:  10%|██████                                                    | 104/1000 [08:32<1:22:Extracting Face2Face:  10%|██████                                                    | 105/1000 [08:34<1:06:Extracting Face2Face:  11%|██████▏                                                   | 106/1000 [08:45<1:37:Extracting Face2Face:  11%|██████▏                                                   | 107/1000 [08:49<1:26:Extracting Face2Face:  11%|██████▎                                                   | 108/1000 [08:51<1:09:Extracting Face2Face:  11%|██████▎                                                   | 109/1000 [08:55<1:02:Extracting Face2Face:  11%|██████▌                                                     | 110/1000 [08:58<57:Extracting Face2Face:  11%|██████▋                                                     | 111/1000 [09:01<56:Extracting Face2Face:  11%|██████▋                                                     | 112/1000 [09:05<53:Extracting Face2Face:  11%|██████▌                                                   | 113/1000 [09:13<1:16:Extracting Face2Face:  11%|██████▌                                                   | 114/1000 [09:15<1:02:Extracting Face2Face:  12%|██████▉                                                     | 115/1000 [09:18<55:Extracting Face2Face:  12%|██████▉                                                     | 116/1000 [09:21<54:Extracting Face2Face:  12%|██████▊                                                   | 117/1000 [09:37<1:46:Extracting Face2Face:  12%|██████▊                                                   | 118/1000 [09:41<1:32:Extracting Face2Face:  12%|██████▉                                                   | 119/1000 [09:43<1:12:Extracting Face2Face:  12%|██████▉                                                   | 120/1000 [10:02<2:14:Extracting Face2Face:  12%|███████                                                   | 121/1000 [10:08<2:00:Extracting Face2Face:  12%|███████                                                   | 122/1000 [10:13<1:45:Extracting Face2Face:  12%|███████▏                                                  | 123/1000 [10:17<1:30:Extracting Face2Face:  12%|███████▏                                                  | 124/1000 [10:19<1:14:Extracting Face2Face:  12%|███████▎                                                  | 125/1000 [10:22<1:03:Extracting Face2Face:  13%|███████▌                                                    | 126/1000 [10:25<55:Extracting Face2Face:  13%|███████▌                                                    | 127/1000 [10:29<56:Extracting Face2Face:  13%|███████▋                                                    | 128/1000 [10:32<56:Extracting Face2Face:  13%|███████▋                                                    | 129/1000 [10:37<58:Extracting Face2Face:  13%|███████▌                                                  | 130/1000 [10:55<2:00:Extracting Face2Face:  13%|███████▌                                                  | 131/1000 [10:59<1:41:Extracting Face2Face:  13%|███████▋                                                  | 132/1000 [11:06<1:42:Extracting Face2Face:  13%|███████▋                                                  | 133/1000 [11:09<1:22:Extracting Face2Face:  13%|███████▊                                                  | 134/1000 [11:11<1:07:Extracting Face2Face:  14%|███████▊                                                  | 135/1000 [11:18<1:18:Extracting Face2Face:  14%|███████▉                                                  | 136/1000 [11:24<1:18:Extracting Face2Face:  14%|███████▉                                                  | 137/1000 [11:26<1:05:Extracting Face2Face:  14%|████████                                                  | 138/1000 [11:34<1:19:Extracting Face2Face:  14%|████████                                                  | 139/1000 [11:37<1:09:Extracting Face2Face:  14%|████████                                                  | 140/1000 [11:49<1:39:Extracting Face2Face:  14%|████████▏                                                 | 141/1000 [11:57<1:43:Extracting Face2Face:  14%|████████▏                                                 | 142/1000 [11:59<1:19:Extracting Face2Face:  14%|████████▎                                                 | 143/1000 [12:02<1:11:Extracting Face2Face:  14%|████████▎                                                 | 144/1000 [12:08<1:14:Extracting Face2Face:  14%|████████▍                                                 | 145/1000 [12:16<1:25:Extracting Face2Face:  15%|████████▍                                                 | 146/1000 [12:19<1:13:Extracting Face2Face:  15%|████████▌                                                 | 147/1000 [12:26<1:22:Extracting Face2Face:  15%|████████▌                                                 | 148/1000 [12:33<1:26:Extracting Face2Face:  15%|████████▋                                                 | 149/1000 [12:36<1:11:Extracting Face2Face:  15%|████████▋                                                 | 150/1000 [12:49<1:47:Extracting Face2Face:  15%|████████▊                                                 | 151/1000 [12:52<1:27:Extracting Face2Face:  15%|████████▊                                                 | 152/1000 [12:56<1:16:Extracting Face2Face:  15%|████████▊                                                 | 153/1000 [13:02<1:19:Extracting Face2Face:  15%|████████▉                                                 | 154/1000 [13:08<1:22:Extracting Face2Face:  16%|████████▉                                                 | 155/1000 [13:12<1:14:Extracting Face2Face:  16%|█████████                                                 | 156/1000 [13:17<1:12:Extracting Face2Face:  16%|█████████                                                 | 157/1000 [13:21<1:04:Extracting Face2Face:  16%|█████████▏                                                | 158/1000 [13:27<1:10:Extracting Face2Face:  16%|█████████▏                                                | 159/1000 [13:30<1:03:Extracting Face2Face:  16%|█████████▌                                                  | 160/1000 [13:32<53:Extracting Face2Face:  16%|█████████▋                                                  | 161/1000 [13:35<49:Extracting Face2Face:  16%|█████████▋                                                  | 162/1000 [13:39<52:Extracting Face2Face:  16%|█████████▊                                                  | 163/1000 [13:45<59:Extracting Face2Face:  16%|█████████▊                                                  | 164/1000 [13:47<53:Extracting Face2Face:  16%|█████████▉                                                  | 165/1000 [13:52<54:Extracting Face2Face:  17%|█████████▋                                                | 166/1000 [13:59<1:08:Extracting Face2Face:  17%|█████████▋                                                | 167/1000 [14:03<1:04:Extracting Face2Face:  17%|██████████                                                  | 168/1000 [14:05<52:Extracting Face2Face:  17%|██████████▏                                                 | 169/1000 [14:09<53:Extracting Face2Face:  17%|██████████▏                                                 | 170/1000 [14:13<54:Extracting Face2Face:  17%|██████████▎                                                 | 171/1000 [14:15<45:Extracting Face2Face:  17%|██████████▎                                                 | 172/1000 [14:17<42:Extracting Face2Face:  17%|██████████▍                                                 | 173/1000 [14:20<43:Extracting Face2Face:  17%|██████████                                                | 174/1000 [14:28<1:02:Extracting Face2Face:  18%|██████████▏                                               | 175/1000 [14:37<1:17:Extracting Face2Face:  18%|██████████▏                                               | 176/1000 [14:39<1:03:Extracting Face2Face:  18%|██████████▎                                               | 177/1000 [14:44<1:05:Extracting Face2Face:  18%|██████████▎                                               | 178/1000 [14:48<1:03:Extracting Face2Face:  18%|██████████▍                                               | 179/1000 [14:53<1:04:Extracting Face2Face:  18%|██████████▊                                                 | 180/1000 [14:55<52:Extracting Face2Face:  18%|██████████▊                                                 | 181/1000 [15:00<55:Extracting Face2Face:  18%|██████████▌                                               | 182/1000 [15:08<1:14:Extracting Face2Face:  18%|██████████▌                                               | 183/1000 [15:12<1:07:Extracting Face2Face:  18%|███████████                                                 | 184/1000 [15:14<55:Extracting Face2Face:  18%|███████████                                                 | 185/1000 [15:17<49:Extracting Face2Face:  19%|██████████▊                                               | 186/1000 [15:25<1:08:Extracting Face2Face:  19%|███████████▏                                                | 187/1000 [15:27<55:Extracting Face2Face:  19%|██████████▉                                               | 188/1000 [15:36<1:15:Extracting Face2Face:  19%|██████████▉                                               | 189/1000 [15:40<1:08:Extracting Face2Face:  19%|███████████                                               | 190/1000 [15:46<1:13:Extracting Face2Face:  19%|███████████▍                                                | 191/1000 [15:48<59:Extracting Face2Face:  22%|█████████████                                               | 21Extracting Face2Face:  22%|█████████████▏                                              | 21Extracting Face2Face:  22%|█████████████▏                                              | 22Extracting Face2Face:  22%|█████████████▎                                              | 22Extracting Face2Face: 100%|█████████████████████████████████████████████████████████| 1000/1000 [1:21:54<00:00,  4.91s/it]
+✅ Successfully saved 17459 face images for Face2Face!
+
+Processing 1000 videos in 'FaceSwap'...
+Extracting FaceSwap: 100%|███████████████████████████████████████████████████████████████████████████████████████████████| 1000/1000 [1:06:00<00:00,  3.96s/it]
+✅ Successfully saved 14028 face images for FaceSwap!
+
+Processing 1000 videos in 'NeuralTextures'...
+Extracting NeuralTextures: 100%|█████████████████████████████████████████████████████████████████████████████████████████| 1000/1000 [1:07:58<00:00,  4.08s/it]
+✅ Successfully saved 14028 face images for NeuralTextures!
+
+✅ All Preprocessing Complete!
+(deepguard) aditya@adityas-MacBook-Pro src % python dataset.py
+(deepguard) aditya@adityas-MacBook-Pro src % python dataset.py
+Testing DeepGuard Data Loader...
+⚖️ Dataset balanced: 17459 Real | 17459 Fake
+
+ Data Loader is working perfectly!
+RGB Batch Shape: torch.Size([16, 3, 256, 256])
+FFT Batch Shape: torch.Size([16, 1, 256, 256])
+Labels Batch:    torch.Size([16])
+(deepguard) aditya@adityas-MacBook-Pro src % python model.py
+Initializing DeepGuard Dual-Stream Model...
+
+✅ Network Architecture is mathematically sound!
+Input RGB Shape: torch.Size([16, 3, 256, 256])
+Input FFT Shape: torch.Size([16, 1, 256, 256])
+Final Output Shape: torch.Size([16, 1]) -> (Batch Size, 1 Binary Prediction)
+(deepguard) aditya@adityas-MacBook-Pro src % python model.py
+Initializing DeepGuard Dual-Stream Model...
+
+✅ Network Architecture is mathematically sound!
+Input RGB Shape: torch.Size([16, 3, 256, 256])
+Input FFT Shape: torch.Size([16, 1, 256, 256])
+Final Output Shape: torch.Size([16]) -> (Batch Size, 1 Binary Prediction)
+(deepguard) aditya@adityas-MacBook-Pro src % python train.py
+python: can't open file '/Users/aditya/Documents/VIT/8thSem/Capstone/Deep_Guard/src/train.py': [Errno 2] No such file or directory
+(deepguard) aditya@adityas-MacBook-Pro src % python train.py
+python: can't open file '/Users/aditya/Documents/VIT/8thSem/Capstone/Deep_Guard/src/train.py': [Errno 2] No such file or directory
+(deepguard) aditya@adityas-MacBook-Pro src % python train.py
+ Apple Silicon (MPS) detected! Training on GPU.
+
+Loading dataset...
+⚖️ Dataset balanced: 17459 Real | 17459 Fake
+ Data Split: 27934 Training Images | 6984 Validation Images
+
+🔥 Starting Training Loop...
+Epoch 1/10 [Train]:  85%|█████████████████████████████████████████████████████▊         | 745/873 [08:17<01:Epoch 1/10 [Train]:  85%|█████████████████████████████████████████████████████▊         | 746/873 [08:18<01:Epoch 1/10 [Train]:  86%|█████████████████████████████████████████████████████▉         | 747/873 [08:18<01:Epoch 1/10 [Train]:  86%|█████████████████████████████████████████████████████▉         | 748/873 [08:19<01:Epoch 1/10 [Train]:  86%|██████████████████████████████████████████████████████         | 749/873 [08:20<01:Epoch 1/10 [Train]:  86%|██████████████████████████████████████████████████████         | 750/873 [08:20<01:Epoch 1/10 [Train]:  86%|██████████████████████████████████████████████████████▏        | 751/873 [08:21<01:Epoch 1/10 [Train]:  86%|██████████████████████████████████████████████████████▎        | 752/873 [08:22<01:Epoch 1/10 [Train]:  86%|██████████████████████████████████████████████████████▎        | 753/873 [08:22<01:Epoch 1/10 [Train]:  86%|██████████████████████████████████████████████████████▍        | 754/873 [08:23<01:Epoch 1/10 [Train]:  86%|██████████████████████████████████████████████████████▍        | 755/873 [08:24<01:Epoch 1/10 [Train]:  87%|██████████████████████████████████████████████████████▌        | 756/873 [08:24<01:Epoch 1/10 [Train]:  87%|██████████████████████████████████████████████████████▋        | 757/873 [08:25<01:Epoch 1/10 [Train]:  87%|██████████████████████████████████████████████████████▋        | 758/873 [08:26<01:Epoch 1/10 [Train]:  87%|██████████████████████████████████████████████████████▊        | 759/873 [08:26<01:Epoch 1/10 [Train]:  87%|██████████████████████████████████████████████████████▊        | 760/873 [08:27<01:Epoch 1/10 [Train]:  87%|██████████████████████████████████████████████████████▉        | 761/873 [08:28<01:Epoch 1/10 [Train]:  87%|██████████████████████████████████████████████████████▉        | 762/873 [08:28<01:Epoch 1/10 [Train]:  87%|███████████████████████████████████████████████████████        | 763/873 [08:29<01:Epoch 1/10 [Train]:  88%|███████████████████████████████████████████████████████▏       | 764/873 [08:30<01:Epoch 1/10 [Train]:  88%|███████████████████████████████████████████████████████▏       | 765/873 [08:30<01:Epoch 1/10 [Train]:  88%|███████████████████████████████████████████████████████▎       | 766/873 [08:31<01:Epoch 1/10 [Train]:  88%|███████████████████████████████████████████████████████▎       | 767/873 [08:32<01:Epoch 1/10 [Train]:  88%|███████████████████████████████████████████████████████▍       | 768/873 [08:32<01:Epoch 1/10 [Train]:  88%|███████████████████████████████████████████████████████▍       | 769/873 [08:33<01:Epoch 1/10 [Train]:  88%|███████████████████████████████████████████████████████▌       | 770/873 [08:33<01:Epoch 1/10 [Train]:  88%|███████████████████████████████████████████████████████▋       | 771/873 [08:34<01:Epoch 1/10 [Train]:  88%|███████████████████████████████████████████████████████▋       | 772/873 [08:35<01:Epoch 1/10 [Train]:  89%|███████████████████████████████████████████████████████▊       | 773/873 [08:35<01:Epoch 1/10 [Train]:  89%|███████████████████████████████████████████████████████▊       | 774/873 [08:36<01:Epoch 1/10 [Train]:  89%|███████████████████████████████████████████████████████▉       | 775/873 [08:37<01:Epoch 1/10 [Train]:  89%|████████████████████████████████████████████████████████       | 776/873 [08:37<01:Epoch 1/10 [Train]:  89%|████████████████████████████████████████████████████████       | 777/873 [08:38<01:Epoch 1/10 [Train]:  89%|████████████████████████████████████████████████████████▏      | 778/873 [08:39<01:Epoch 1/10 [Train]:  89%|████████████████████████████████████████████████████████▏      | 779/873 [08:39<01:Epoch 1/10 [Train]:  89%|████████████████████████████████████████████████████████▎      | 780/873 [08:40<01:Epoch 1/10 [Train]:  89%|████████████████████████████████████████████████████████▎      | 781/873 [08:40<00:Epoch 1/10 [Train]:  90%|████████████████████████████████████████████████████████▍      | 782/873 [08:41<00:Epoch 1/10 [Train]:  90%|████████████████████████████████████████████████████████▌      | 783/873 [08:42<00:Epoch 1/10 [Train]:  90%|████████████████████████████████████████████████████████▌      | 784/873 [08:42<00:Epoch 1/10 [Train]:  90%|████████████████████████████████████████████████████████▋      | 785/873 [08:43<00:Epoch 1/10 [Train]:  90%|████████████████████████████████████████████████████████▋      | 786/873 [08:44<00:Epoch 1/10 [Train]:  90%|████████████████████████████████████████████████████████▊      | 787/873 [08:44<00:Epoch 1/10 [Train]:  90%|████████████████████████████████████████████████████████▊      | 788/873 [08:45<00:Epoch 1/10 [Train]:  90%|████████████████████████████████████████████████████████▉      | 789/873 [08:46<00:Epoch 1/10 [Train]:  90%|█████████████████████████████████████████████████████████      | 790/873 [08:46<00:Epoch 1/10 [Train]:  91%|█████████████████████████████████████████████████████████      | 791/873 [08:47<00:Epoch 1/10 [Train]:  91%|█████████████████████████████Epoch 1/10 [Train]:  91%|█████████████████████████████Epoch 1/10 [Train]:  91%|█████████████████████████████Epoch 1/10 [Train]:  91%|█████████████████████████████Epoch 1/10 [Train]:  91%|█████████████████████████████Epoch 1/10 [Train]:  91%|█████████████████████████████Epoch 1/10 [Train]:  91%|█████████████████████████████Epoch 1/10 [Train]:  92%|█████████████████████████████Epoch 1/10 [Train]:  92%|█████████████████████████████Epoch 1/10 [Train]:  92%|█████████████████████████████Epoch 1/10 [Train]:  92%|█████████████████████████████Epoch 1/10 [Train]:  92%|█████████████████████████████Epoch 1/10 [Train]:  92%|█████████████████████████████Epoch 1/10 [Train]:  92%|█████████████████████████████Epoch 1/10 [Train]:  92%|█████████████████████████████Epoch 1/10 [Train]:  92%|█████████████████████████████Epoch 1/10 [Train]:  93%|█████████████████████████████Epoch 1/10 [Train]:  93%|█████████████████████████████Epoch 1/10 [Train]:  93%|█████████████████████████████Epoch 1/10 [Train]:  93%|█████████████████████████████Epoch 1/10 [Train]:  93%|█████████████████████████████Epoch 1/10 [Train]:  93%|█████████████████████████████Epoch 1/10 [Train]:  93%|██████████████████████████████████████████████████████████▋    | 814/873 [09:02<00:Epoch 1/10 [Train]:  93%|██████████████████████████████████████████████████████████▊    | 815/873 [09:02<00:Epoch 1/10 [Train]:  93%|██████████████████████████████████████████████████████████▉    | 816/873 [09:03<00:Epoch 1/10 [Train]:  94%|██████████████████████████████████████████████████████████▉    | 817/873 [09:03<00:Epoch 1/10 [Train]:  94%|███████████████████████████████████████████████████████████    | 818/873 [09:04<00:Epoch 1/10 [Train]:  94%|███████████████████████████████████████████████████████████    | 819/873 [09:05<00:Epoch 1/10 [Train]:  94%|███████████████████████████████████████████████████████████▏   | 820/873 [09:05<00:Epoch 1/10 [Train]:  94%|███████████████████████████████████████████████████████████▏   | 821/873 [09:06<00:Epoch 1/10 [Train]:  94%|███████████████████████████████████████████████████████████▎   | 822/873 [09:07<00:Epoch 1/10 [Train]:  94%|███████████████████████████████████████████████████████████▍   | 823/873 [09:07<00:Epoch 1/10 [Train]:  94%|███████████████████████████████████████████████████████████▍   | 824/873 [09:08<00:Epoch 1/10 [Train]:  95%|███████████████████████████████████████████████████████████▌   | 825/873 [09:09<00:Epoch 1/10 [Train]:  95%|███████████████████████████████████████████████████████████▌   | 826/873 [09:09<00:Epoch 1/10 [Train]:  95%|███████████████████████████████████████████████████████████▋   | 827/873 [09:10<00:Epoch 1/10 [Train]:  95%|███████████████████████████████████████████████████████████▊   | 828/873 [09:11<00:Epoch 1/10 [Train]:  95%|███████████████████████████████████████████████████████████▊   | 829/873 [09:11<00:Epoch 1/10 [Train]:  95%|███████████████████████████████████████████████████████████▉   | 830/873 [09:12<00:Epoch 1/10 [Train]:  95%|███████████████████████████████████████████████████████████▉   | 831/873 [09:12<00:Epoch 1/10 [Train]:  95%|████████████████████████████████████████████████████████████   | 832/873 [09:13<00:Epoch 1/10 [Train]:  95%|████████████████████████████████████████████████████████████   | 833/873 [09:14<00:Epoch 1/10 [Train]:  96%|████████████████████████████████████████████████████████████▏  | 834/873 [09:14<00:Epoch 1/10 [Train]:  96%|████████████████████████████████████████████████████████████▎  | 835/873 [09:15<00:Epoch 1/10 [Train]:  96%|████████████████████████████████████████████████████████████▎  | 836/873 [09:16<00:Epoch 1/10 [Train]:  96%|████████████████████████████████████████████████████████████▍  | 837/873 [09:16<00:Epoch 1/10 [Train]:  96%|████████████████████████████████████████████████████████████▍  | 838/873 [09:17<00:Epoch 1/10 [Train]:  96%|████████████████████████████████████████████████████████████▌  | 839/873 [09:18<00:Epoch 1/10 [Train]:  96%|████████████████████████████████████████████████████████████▌  | 840/873 [09:18<00:Epoch 1/10 [Train]:  96%|████████████████████████████████████████████████████████████▋  | 841/873 [09:19<00:Epoch 1/10 [Train]:  96%|████████████████████████████████████████████████████████████▊  | 842/873 [09:19<00:Epoch 1/10 [Train]:  97%|████████████████████████████████████████████████████████████▊  | 843/873 [09:20<00:Epoch 1/10 [Train]:  97%|████████████████████████████████████████████████████████████▉  | 844/873 [09:21<00:Epoch 1/10 [Train]:  97%|████████████████████████████████████████████████████████████▉  | 845/873 [09:21<00:Epoch 1/10 [Train]:  97%|█████████████████████████████████████████████████████████████  | 846/873 [09:22<00:Epoch 1/10 [Train]:  97%|█████████████████████████████████████████████████████████████  | 847/873 [09:23<00:Epoch 1/10 [Train]:  97%|█████████████████████████████████████████████████████████████▏ | 848/873 [09:23<00:Epoch 1/10 [Train]:  97%|█████████████████████████████████████████████████████████████▎ | 849/873 [09:24<00:Epoch 1/10 [Train]:  97%|█████████████████████████████████████████████████████████████▎ | 850/873 [09:24<00:Epoch 1/10 [Train]:  97%|█████████████████████████████████████████████████████████████▍ | 851/873 [09:25<00:Epoch 1/10 [Train]:  98%|█████████████████████████████████████████████████████████████▍ | 852/873 [09:26<00:Epoch 1/10 [Train]:  98%|█████████████████████████████████████████████████████████████▌ | 853/873 [09:26<00:Epoch 1/10 [Train]:  98%|█████████████████████████████████████████████████████████████▋ | 854/873 [09:27<00:Epoch 1/10 [Train]:  98%|█████████████████████████████████████████████████████████████▋ | 855/873 [09:28<00:Epoch 1/10 [Train]:  98%|█████████████████████████████████████████████████████████████▊ | 856/873 [09:28<00:Epoch 1/10 [Train]:  98%|█████████████████████████████████████████████████████████████▊ | 857/873 [09:29<00:Epoch 1/10 [Train]:  98%|█████████████████████████████████████████████████████████████▉ | 858/873 [09:30<00:Epoch 1/10 [Train]:  98%|█████████████████████████████████████████████████████████████▉ | 859/873 [09:30<00:Epoch 1/10 [Train]:  99%|██████████████████████████████████████████████████████████████ | 860/873 [09:31<00:Epoch 1/10 [Train]:  99%|██████████████████████████████████████████████████████████████▏| 861/873 [09:31<00:Epoch 1/10 [Train]:  99%|██████████████████████████████████████████████████████████████▏| 862/873 [09:32<00:Epoch 1/10 [Train]:  99%|██████████████████████████████████████████████████████████████▎| 863/873 [09:33<00:Epoch 1/10 [Train]:  99%|██████████████████████████████████████████████████████████████▎| 864/873 [09:33<00:Epoch 1/10 [Train]:  99%|██████████████████████████████████████████████████████████████▍| 865/873 [09:34<00:Epoch 1/10 [Train]:  99%|██████████████████████████████████████████████████████████████▍| 866/873 [09:35<00:Epoch 1/10 [Train]:  99%|██████████████████████████████████████████████████████████████▌| 867/873 [09:35<00:Epoch 1/10 [Train]:  99%|██████████████████████████████████████████████████████████████▋| 868/873 [09:36<00:Epoch 1/10 [Train]: 100%|██████████████████████████████████████████████████████████████▋| 869/873 [09:36<00:Epoch 1/10 [Train]: 100%|██████████████████████████████████████████████████████████████▊| 870/873 [09:37<00:Epoch 1/10 [Train]: 100%|██████████████████████████████████████████████████████████████▊| 871/873 [09:38<00:Epoch 1/10 [Train]: 100%|██████████████████████████████████████████████████████████████▉| 872/873 [09:38<00:Epoch 1/10 [Train]: 100%|███████████████████████████████████████████████████████████████| 873/873 [09:43<00:Epoch 1/10 [Train]: 100%|███████████████████████████████████████████████████████████████| 873/873 [09:43<00:00,  1.50it/s]
+Epoch 1/10 [Val]: 100%|█| 219/219 [00:55<00:00,  3.92i
+ Epoch 1 Results: Train Loss: 0.3475 | Train Acc: 84.11% | Val Loss: 0.1858 | Val Acc: 92.75%
+ New best model saved to ../models/deepguard_best.pth
+
+Epoch 2/10 [Train]: 100%|███████████████████████████████████████████████████| 873/873 [09:13<00:00,  1.58it/s]
+Epoch 2/10 [Val]: 100%|█████████████████████████████████████████████████████| 219/219 [00:55<00:00,  3.97it/s]
+ Epoch 2 Results: Train Loss: 0.1788 | Train Acc: 93.26% | Val Loss: 0.1235 | Val Acc: 95.60%
+ New best model saved to ../models/deepguard_best.pth
+
+Epoch 3/10 [Train]: 100%|███████████████████████████████████████████████████| 873/873 [09:27<00:00,  1.54it/s]
+
+
+Epoch 3/10 [Val]: 100%|█████████████████████████████████████████████████████| 219/219 [00:56<00:00,  3.85it/s]
+ Epoch 3 Results: Train Loss: 0.1263 | Train Acc: 95.30% | Val Loss: 0.1058 | Val Acc: 95.99%
+ New best model saved to ../models/deepguard_best.pth
+
+Epoch 4/10 [Train]: 100%|███████████████████████████████████████████████████| 873/873 [09:03<00:00,  1.60it/s]
+Epoch 4/10 [Val]: 100%|█████████████████████████████████████████████████████| 219/219 [00:51<00:00,  4.22it/s]
+ Epoch 4 Results: Train Loss: 0.0948 | Train Acc: 96.55% | Val Loss: 0.1043 | Val Acc: 96.08%
+ New best model saved to ../models/deepguard_best.pth
+
+Epoch 5/10 [Train]: 100%|███████████████████████████████████████████████████| 873/873 [08:54<00:00,  1.63it/s]
+Epoch 5/10 [Val]: 100%|█████████████████████████████████████████████████████| 219/219 [00:51<00:00,  4.28it/s]
+ Epoch 5 Results: Train Loss: 0.0767 | Train Acc: 97.16% | Val Loss: 0.0904 | Val Acc: 96.94%
+ New best model saved to ../models/deepguard_best.pth
+
+Epoch 6/10 [Train]: 100%|███████████████████████████████████████████████████| 873/873 [08:54<00:00,  1.63it/s]
+Epoch 6/10 [Val]: 100%|█████████████████████████████████████████████████████| 219/219 [00:50<00:00,  4.31it/s]
+ Epoch 6 Results: Train Loss: 0.0626 | Train Acc: 97.80% | Val Loss: 0.0859 | Val Acc: 96.94%
+ New best model saved to ../models/deepguard_best.pth
+
+Epoch 7/10 [Train]: 100%|███████████████████████████████████████████████████| 873/873 [08:54<00:00,  1.63it/s]
+Epoch 7/10 [Val]: 100%|█████████████████████████████████████████████████████| 219/219 [00:51<00:00,  4.25it/s]
+ Epoch 7 Results: Train Loss: 0.0514 | Train Acc: 98.17% | Val Loss: 0.0965 | Val Acc: 96.65%
+Epoch 8/10 [Train]: 100%|███████████████████████████████████████████████████| 873/873 [08:54<00:00,  1.63it/s]
+Epoch 8/10 [Val]: 100%|█████████████████████████████████████████████████████| 219/219 [00:51<00:00,  4.27it/s]
+ Epoch 8 Results: Train Loss: 0.0436 | Train Acc: 98.49% | Val Loss: 0.1128 | Val Acc: 96.39%
+Epoch 9/10 [Train]: 100%|███████████████████████████████████████████████████| 873/873 [08:53<00:00,  1.64it/s]
+Epoch 9/10 [Val]: 100%|█████████████████████████████████████████████████████| 219/219 [00:52<00:00,  4.19it/s]
+ Epoch 9 Results: Train Loss: 0.0406 | Train Acc: 98.63% | Val Loss: 0.0981 | Val Acc: 96.74%
+Epoch 10/10 [Train]: 100%|██████████████████████████████████████████████████| 873/873 [08:56<00:00,  1.63it/s]
+Epoch 10/10 [Val]: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████| 219/219 [00:52<00:00,  4.14it/s]
+ Epoch 10 Results: Train Loss: 0.0339 | Train Acc: 98.79% | Val Loss: 0.0885 | Val Acc: 97.01%
+(deepguard) aditya@adityas-MacBook-Pro src % 
+
+
+
+
+
+
+
+(deepguard) aditya@adityas-MacBook-Pro src % python train_phase3.py
+ Apple Silicon (MPS) detected! Training on GPU.
+
+ Loading the Master Dataset
+⚖️ Dataset balanced: 18994 Real | 18994 Fake
+ Injecting weights from ../models/deepguard_final_master.pth...
+ unfreezing the EfficientNet 
+
+ Starting Phase 3: End-to-End Sharpening
+Epoch 1/5 [Train]: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████| 1900/1900 [11:06<00:00,  2.85it/s]
+Epoch 1/5 [Val]: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 475/475 [01:01<00:00,  7.74it/s]
+ Epoch 1: Train Loss: 0.3786 | Train Acc: 82.66% | Val Loss: 0.2912 | Val Acc: 86.89%
+train phase 3 model saved with  86.89% Acc!
+
+Epoch 2/5 [Train]: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████| 1900/1900 [10:28<00:00,  3.03it/s]
+Epoch 2/5 [Val]: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 475/475 [00:55<00:00,  8.52it/s]
+ Epoch 2: Train Loss: 0.2459 | Train Acc: 89.71% | Val Loss: 0.1791 | Val Acc: 93.10%
+train phase 3 model saved with  93.10% Acc!
+
+Epoch 3/5 [Train]: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████| 1900/1900 [10:26<00:00,  3.03it/s]
+Epoch 3/5 [Val]: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 475/475 [00:55<00:00,  8.52it/s]
+ Epoch 3: Train Loss: 0.1990 | Train Acc: 91.81% | Val Loss: 0.3089 | Val Acc: 86.76%
+Epoch 4/5 [Train]: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████| 1900/1900 [10:27<00:00,  3.03it/s]
+Epoch 4/5 [Val]: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 475/475 [00:56<00:00,  8.43it/s]
+ Epoch 4: Train Loss: 0.1645 | Train Acc: 93.48% | Val Loss: 0.1333 | Val Acc: 94.80%
+train phase 3 model saved with  94.80% Acc!
+
+Epoch 5/5 [Train]: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████| 1900/1900 [10:26<00:00,  3.03it/s]
+Epoch 5/5 [Val]: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 475/475 [00:56<00:00,  8.40it/s]
+ Epoch 5: Train Loss: 0.1394 | Train Acc: 94.49% | Val Loss: 0.1226 | Val Acc: 95.39%
+train phase 3 model saved with  95.39% Acc!
+
+
+
+
+Training final model 
+
+
+------------------------------
+(deepguard) aditya@adityas-MacBook-Pro src % python train_final.py
+
+ Loading the SOTA Vaccine Dataset...
+ final Dataset Loaded: 235 Real | 264 Fake
+ Total Images: 499 | Training: 399 | Validation: 100
+Injecting baseline weights from ../models/deepguard_ultimate.pth...
+ Locking EfficientNet 
+
+ phase 4
+Epoch 1/10 [Train]: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:06<00:00,  4.08it/s]
+Epoch 1/10 [Val]: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 7/7 [00:01<00:00,  5.13it/s]
+Epoch 1: Train Loss: 0.8265 | Train Acc: 64.66% | Val Loss: 0.6061 | Val Acc: 74.00%
+train final model saved with 74.00% Acc!
+
+Epoch 2/10 [Train]: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:03<00:00,  6.35it/s]
+Epoch 2/10 [Val]: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 7/7 [00:00<00:00,  8.89it/s]
+Epoch 2: Train Loss: 0.6244 | Train Acc: 74.19% | Val Loss: 0.4824 | Val Acc: 78.00%
+train final model saved with 78.00% Acc!
+
+Epoch 3/10 [Train]: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:03<00:00,  6.69it/s]
+Epoch 3/10 [Val]: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 7/7 [00:00<00:00,  8.49it/s]
+Epoch 3: Train Loss: 0.4877 | Train Acc: 78.45% | Val Loss: 0.3810 | Val Acc: 81.00%
+train final model saved with 81.00% Acc!
+
+Epoch 4/10 [Train]: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:03<00:00,  6.75it/s]
+Epoch 4/10 [Val]: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 7/7 [00:00<00:00,  8.89it/s]
+Epoch 4: Train Loss: 0.4264 | Train Acc: 79.70% | Val Loss: 0.3200 | Val Acc: 84.00%
+train final model saved with 84.00% Acc!
+
+Epoch 5/10 [Train]: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:03<00:00,  6.53it/s]
+Epoch 5/10 [Val]: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 7/7 [00:00<00:00,  8.76it/s]
+Epoch 5: Train Loss: 0.3318 | Train Acc: 86.47% | Val Loss: 0.2758 | Val Acc: 88.00%
+train final model saved with 88.00% Acc!
+
+Epoch 6/10 [Train]: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:03<00:00,  6.57it/s]
+Epoch 6/10 [Val]: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 7/7 [00:00<00:00,  9.00it/s]
+Epoch 6: Train Loss: 0.3009 | Train Acc: 86.47% | Val Loss: 0.2426 | Val Acc: 89.00%
+train final model saved with 89.00% Acc!
+
+Epoch 7/10 [Train]: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:03<00:00,  6.91it/s]
+Epoch 7/10 [Val]: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 7/7 [00:00<00:00,  9.45it/s]
+Epoch 7: Train Loss: 0.2814 | Train Acc: 88.22% | Val Loss: 0.2182 | Val Acc: 89.00%
+Epoch 8/10 [Train]: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:03<00:00,  7.00it/s]
+Epoch 8/10 [Val]: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 7/7 [00:00<00:00,  9.44it/s]
+Epoch 8: Train Loss: 0.2502 | Train Acc: 89.22% | Val Loss: 0.1917 | Val Acc: 90.00%
+train final model saved with 90.00% Acc!
+
+Epoch 9/10 [Train]: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:03<00:00,  6.67it/s]
+Epoch 9/10 [Val]: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 7/7 [00:00<00:00,  8.88it/s]
+Epoch 9: Train Loss: 0.2293 | Train Acc: 89.47% | Val Loss: 0.1735 | Val Acc: 94.00%
+train final model saved with 94.00% Acc!
+
+Epoch 10/10 [Train]: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:03<00:00,  6.69it/s]
+Epoch 10/10 [Val]: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 7/7 [00:00<00:00,  8.48it/s]
+Epoch 10: Train Loss: 0.2163 | Train Acc: 91.23% | Val Loss: 0.1565 | Val Acc: 94.00%
+train final model saved with 94.00% Acc!

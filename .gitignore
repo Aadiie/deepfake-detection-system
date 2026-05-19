@@ -1,0 +1,31 @@
+# Dataset
+data/
+
+# Frontend dependencies
+frontend/node_modules/
+
+# Frontend build
+frontend/dist/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+venv/
+.env
+
+# Logs
+*.log
+
+# Mac files
+.DS_Store
+
+# Ignore all model weights
+models/*.pth
+
+# But keep best final model
+!models/deepguard_v6_ready.pth
